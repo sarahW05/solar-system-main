@@ -44,6 +44,8 @@ app.get('/nasaPod', async(req, res) => {
    res.render('nasa.ejs', {pic: nasaImageUrl});
 });
 
-app.listen(3000, () => {
-   console.log('server started');
+const PORT = process.env.PORT || 3000;
+
+app.listen(PORT, () => {
+  console.log(`server started on port ${PORT}`);
 });
